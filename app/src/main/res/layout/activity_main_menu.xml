@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Image -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/food" />
+
+    <!-- Foreground Content -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp"
+        android:gravity="center"
+        android:background="#AA000000"> <!-- Slightly dark overlay -->
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Foods of Tomorrow"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:paddingBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnChicken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chicken"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnBeef"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Beef"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnPork"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pork"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnFavorites"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Favorites" />
+    </LinearLayout>
+</FrameLayout>
